@@ -69,3 +69,6 @@ func _play_intro() -> void:
     await get_tree().create_timer(1.5).timeout
 
     status_label.text = "SYSTEM READY"
+    await get_tree().create_timer(1.2).timeout
+    get_tree().change_scene_to_file("res://scenes/ui/language_selection.tscn")
+
