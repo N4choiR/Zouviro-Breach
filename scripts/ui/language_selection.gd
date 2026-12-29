@@ -97,3 +97,6 @@ func _select_language(language_code: String) -> void:
     var error := config.save("user://settings.cfg")
     if error != OK:
         status_label.text = "ERROR SAVING LANGUAGE"
+    else:
+        get_tree().change_scene_to_file("res://scenes/ui/player_profile.tscn")
+
