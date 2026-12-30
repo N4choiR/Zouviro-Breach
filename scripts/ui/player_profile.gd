@@ -155,5 +155,7 @@ func _save_profile() -> void:
 
     if error == OK:
         status_label.text = LanguageManager.translate("profile.saved")
+        await get_tree().create_timer(1.0).timeout
+        get_tree().change_scene_to_file("res://scenes/ui/story_introduction.tscn")
     else:
         status_label.text = LanguageManager.translate("profile.save_error")

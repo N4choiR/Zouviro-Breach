@@ -30,7 +30,17 @@ const TRANSLATIONS := {
         "profile.back": "BACK",
         "profile.saved": "PROFILE SAVED SUCCESSFULLY",
         "profile.enter_name": "PLEASE ENTER A PLAYER NAME",
-        "profile.save_error": "ERROR SAVING PROFILE"
+        "profile.save_error": "ERROR SAVING PROFILE",
+        "story.title": "THE FIRST SIGNAL",
+        "story.part1": "The digital world has a hidden side.",
+        "story.part2": "Beneath the surface of the internet lies a network where identities disappear, secrets are traded, and information is the most powerful weapon.",
+        "story.part3": "For years, this network remained invisible. Until tonight.",
+        "story.part4": "An unknown signal has reached your system. No sender. No origin. Just one encrypted message:",
+        "story.message": "We have been watching you. It is time to wake up.",
+        "story.part5": "Your old life ends here.",
+        "story.welcome": "Welcome to ZOUVIRO.",
+        "story.continue": "CONTINUE",
+        "story.skip": "SKIP STORY"
     },
     "fa": {
         "splash.tagline": "ورود به دنیای زیرزمینی دیجیتال",
@@ -54,7 +64,17 @@ const TRANSLATIONS := {
         "profile.back": "بازگشت",
         "profile.saved": "پروفایل با موفقیت ذخیره شد",
         "profile.enter_name": "لطفاً نام بازیکن را وارد کنید",
-        "profile.save_error": "خطا در ذخیره پروفایل"
+        "profile.save_error": "خطا در ذخیره پروفایل",
+        "story.title": "اولین سیگنال",
+        "story.part1": "دنیای دیجیتال، روی پنهان دیگری دارد.",
+        "story.part2": "در اعماق اینترنت، شبکه‌ای وجود دارد که در آن هویت‌ها ناپدید می‌شوند، اسرار معامله می‌شوند و اطلاعات قدرتمندترین سلاح است.",
+        "story.part3": "سال‌ها این شبکه از دید همه پنهان مانده بود. تا امشب.",
+        "story.part4": "سیگنالی ناشناس به سیستم تو رسیده است. بدون فرستنده، بدون مبدأ؛ فقط یک پیام رمزگذاری‌شده:",
+        "story.message": "ما مدت‌هاست تو را زیر نظر داریم. وقت بیدار شدنه.",
+        "story.part5": "زندگی قبلی تو از همین‌جا به پایان می‌رسد.",
+        "story.welcome": "به زوویرو خوش آمدی.",
+        "story.continue": "ادامه",
+        "story.skip": "رد کردن داستان"
     }
 }
 
