@@ -90,4 +90,11 @@ func _play_intro() -> void:
     status_label.text = LanguageManager.translate("splash.ready")
     await get_tree().create_timer(1.2).timeout
 
+    var player_config := ConfigFile.new()
+    if player_config.load("user://player.cfg") == OK:
+        var saved_name := str(player_config.get_value("player", "name", "")).strip_edges()
+        if not saved_name.is_empty():
+            get_tree().change_scene_to_file("res://scenes/ui/main_menu.tscn")
+            return
+
     get_tree().change_scene_to_file("res://scenes/ui/language_selection.tscn")

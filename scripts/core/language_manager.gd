@@ -40,7 +40,13 @@ const TRANSLATIONS := {
         "story.part5": "Your old life ends here.",
         "story.welcome": "Welcome to ZOUVIRO.",
         "story.continue": "CONTINUE",
-        "story.skip": "SKIP STORY"
+        "story.skip": "SKIP STORY",
+        "menu.title": "MAIN TERMINAL",
+        "menu.new_game": "NEW GAME",
+        "menu.continue": "CONTINUE",
+        "menu.settings": "SETTINGS",
+        "menu.language": "LANGUAGE",
+        "menu.exit": "EXIT"
     },
     "fa": {
         "splash.tagline": "ورود به دنیای زیرزمینی دیجیتال",
@@ -74,7 +80,13 @@ const TRANSLATIONS := {
         "story.part5": "زندگی قبلی تو از همین‌جا به پایان می‌رسد.",
         "story.welcome": "به زوویرو خوش آمدی.",
         "story.continue": "ادامه",
-        "story.skip": "رد کردن داستان"
+        "story.skip": "رد کردن داستان",
+        "menu.title": "پایانه اصلی",
+        "menu.new_game": "شروع بازی",
+        "menu.continue": "ادامه بازی",
+        "menu.settings": "تنظیمات",
+        "menu.language": "تغییر زبان",
+        "menu.exit": "خروج"
     }
 }
 

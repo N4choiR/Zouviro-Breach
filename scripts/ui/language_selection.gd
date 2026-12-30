@@ -99,4 +99,11 @@ func _select_language(language_code: String) -> void:
     else:
         layout_direction = Control.LAYOUT_DIRECTION_LTR
 
+    var player_config := ConfigFile.new()
+    if player_config.load("user://player.cfg") == OK:
+        var saved_name := str(player_config.get_value("player", "name", "")).strip_edges()
+        if not saved_name.is_empty():
+            get_tree().change_scene_to_file("res://scenes/ui/main_menu.tscn")
+            return
+
     get_tree().change_scene_to_file("res://scenes/ui/player_profile.tscn")
