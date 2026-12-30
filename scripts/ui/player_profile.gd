@@ -1,7 +1,6 @@
 extends Control
 
 const PLAYER_FILE := "user://player.cfg"
-const DEFAULT_NAME := "Unknown_Player"
 
 var player_name_input: LineEdit
 var status_label: Label
@@ -85,7 +84,7 @@ func _build_interface() -> void:
     player_name_input = LineEdit.new()
     player_name_input.custom_minimum_size = Vector2(0, 72)
     player_name_input.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-    player_name_input.placeholder_text = DEFAULT_NAME
+    player_name_input.placeholder_text = LanguageManager.translate("profile.placeholder")
     player_name_input.text = _get_saved_name()
     player_name_input.max_length = 20
     player_name_input.alignment = HORIZONTAL_ALIGNMENT_CENTER
@@ -136,8 +135,8 @@ func _build_interface() -> void:
 func _get_saved_name() -> String:
     var config := ConfigFile.new()
     if config.load(PLAYER_FILE) == OK:
-        return str(config.get_value("player", "name", DEFAULT_NAME))
-    return DEFAULT_NAME
+        return str(config.get_value("player", "name", ""))
+    return ""
 
 func _go_back() -> void:
     get_tree().change_scene_to_file("res://scenes/ui/language_selection.tscn")
